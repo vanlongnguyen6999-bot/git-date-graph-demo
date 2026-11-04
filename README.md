@@ -1,0 +1,5 @@
+# Git date graph demo
+
+Thử nghiệm biểu đồ GitHub Contributors với ngày commit giả lập. Dữ liệu minh họa, không đại diện cho tiến độ công việc.
+
+- Mẫu thử 11-04 (dữ liệu giả lập)
