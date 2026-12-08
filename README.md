@@ -7,3 +7,5 @@ Thử nghiệm biểu đồ GitHub Contributors với ngày commit giả lập. 
 - Mẫu thử 11-18 (dữ liệu giả lập)
 
 - Mẫu thử 12-02 (dữ liệu giả lập)
+
+- Mẫu thử 12-08 (dữ liệu giả lập)
